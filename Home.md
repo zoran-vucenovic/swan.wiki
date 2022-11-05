@@ -1,0 +1,19 @@
+# Welcome to the Swan wiki!
+
+## Swan is ZX Spectrum 48 emulator.
+
+Only Spectrum 48k is emulated. During developing, the focus has been on achieving accurate emulation of the most popular model. Later models might be emulated in future, but it is not a priority.
+
+**Note:** to have sound in Swan, you need **portaudio** library (http://www.portaudio.com/). Without portaudio Swan will work, but will not produce any sound.
+* In Windows, you can put the portaudio dll in the same folder with swan.exe. You can find prebuild dll for example here: https://github.com/spatialaudio/portaudio-binaries **Important:** You have to choose the correct bitness (32-bit or 64-bit -- must be the same bitness as swan.exe)!
+* In Linux, install libportaudio from your Linux distro's repository.
+
+Swan can open tzx and tap files, as well as snapshot files, z80 and sna.
+To download your favourite old games, you can visit these web sites:
+* https://spectrumcomputing.co.uk/
+* https://worldofspectrum.net/archive/
+* https://worldofspectrum.org/archive/
+
+As said above, emulation accuracy is the main aim in development of Swan. Now Swan:
+* passes all Patrik Rak's tests (https://github.com/raxoft/z80test -- version 1.2, latest at the moment this text is written)
+* emulates memory contention of ula chip, particularly experienced in screen effects produced by screen-drawing timings of ULA chip (for a nice example, try https://spectrumcomputing.co.uk/entry/37853/ZX-Spectrum/Contention_Colours)
