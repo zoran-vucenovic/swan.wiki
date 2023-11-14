@@ -1,14 +1,15 @@
 # Welcome to the Swan wiki!
 
-## Swan is ZX Spectrum 48 emulator.
+## Swan is ZX Spectrum emulator.
 
-Only Spectrum 48k is emulated. During developing, the focus has been on achieving accurate emulation of the most popular model. Later models might be emulated in future, but it is not a priority.
+Swan emulates ZX Spectrum 8-bit home computer. Emulated ZX Spectrum models are 16K, 48K, 128K and +2.
+Swan emulator is devoted to achieving accurate emulation, as well as friendly user interface.
 
 **Note:** to have sound in Swan, you need **portaudio** library (http://www.portaudio.com/). Without portaudio Swan will work, but will not produce any sound.
 * In Windows, you can put the portaudio dll in the same folder with swan.exe. You can find prebuild dll for example here: https://github.com/spatialaudio/portaudio-binaries **Important:** You have to choose the correct bitness (32-bit or 64-bit -- must be the same bitness as swan.exe)!
 * In Linux, install libportaudio from your Linux distro's repository.
 
-Swan can open tape files (tzx, pzx and tap), as well as snapshot files, szx, z80 and sna. To load tape, in main menu choose Tape->Open tape file, then in the emulator type LOAD "" and start the tape (Tape->Play). To speed up loading, choose Options->Don't draw screen while tape is running.
+Swan can open tape files (tzx, pzx and tap), as well as snapshot files (szx, z80 and sna). To load tape, in main menu choose `Tape->Open tape file`, then in the emulator type `LOAD ""` and start the tape (`Tape->Play`). To speed up loading, choose `Options->Don't draw screen while tape is running`.
 
 To download your favourite old games, you can visit these web sites:
 * https://spectrumcomputing.co.uk/
