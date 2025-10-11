@@ -1,4 +1,4 @@
-# Toolbar customization
+# Toolbar customisation
 
 On top of the emulator, an array of buttons, called _toolbar_, can be shown (and it is shown by default).
 
@@ -23,5 +23,5 @@ On the left hand side, you can see the tree view with all menu items and on the 
 * To add a button to the toolbar, select the item you want to add in the tree view on the left and click the _add button_ (the button with the arrow pointing to right). The item will be added to the list on the right and it will disappear from the tree view.
 * To remove an item from the toolbar, select the item in the list on the right and click the _remove button_ (the button with the arrow pointing to left). The item will be removed from the list on the right and it will appear in the tree view, under the menu section it belongs to.
 * To arrange the order of the buttons shown on the toolbar, select the item in the list on the right and use up and down arrow buttons to move it to desired position.
-* To add a divider or a space between the buttons, use the buttons _Add divider_ and _Add space_ (to have more space, you can put more space items ogether). The added divider (or space) is shown in the list on the right and there it can be selected and moved up or down.
+* To add a divider or a space between the buttons, use the buttons _Add divider_ and _Add space_ (to have more space, you can put more space items together). The added divider (or space) is shown in the list on the right and there it can be selected and moved up or down.
 * To reset the toolbar to the default set of buttons, use the button _reset to default_.
