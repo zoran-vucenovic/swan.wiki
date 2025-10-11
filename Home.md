@@ -21,7 +21,6 @@ To download your favourite old games, you can visit these web sites:
 
 As said above, emulation accuracy is the main aim in development of Swan. Now Swan:
 * passes all Patrik Rak's tests (https://github.com/raxoft/z80test -- version 1.2a, latest at the moment this text is written)
-* emulates memory contention of ULA chip, particularly experienced in screen effects produced by screen-drawing timings of ULA chip (for a nice example, try https://spectrumcomputing.co.uk/entry/37853/ZX-Spectrum/Contention_Colours or [other examples listed](https://github.com/zoran-vucenovic/swan/wiki/Swan-tests#contention))
-
-The tests images: https://github.com/zoran-vucenovic/swan/wiki/Swan-tests
+* emulates memory contention of ULA chip, particularly experienced in screen effects produced by screen-drawing timings of ULA chip
+And other tests... (see https://github.com/zoran-vucenovic/swan/wiki/Swan-tests)
 
