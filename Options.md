@@ -29,19 +29,19 @@ Many of the settings found on the Options dialog can be found in the other place
 
 <img width="564" height="547" alt="slika" src="https://github.com/user-attachments/assets/c94a656a-da6a-4aef-a068-463721997373" />
 
-These options are explained in the [Autosaving snapshots](Autosaving-snapshots), where they can also be set.
+These options are explained in the [Autosaving snapshots](../Autosaving-snapshots), where they can also be set.
 
 ## Spectrum colour palette
 
-See: [Colour palette editor](Colour-palettes)
+See: [Colour palette editor](../Colour-palettes)
 
 ## Joystick options
 
-See: [Joystick editor](Joystick-editor)
+See: [Joystick editor](../Joystick-editor)
 
 ## Key mappings
 
-See: [Key mappings](Key-mappings)
+See: [Key mappings](../Key-mappings)
 
 ## Spectrum model
 
@@ -74,4 +74,4 @@ Spectrum +3 is not yet supported
 
 ## Toolbar
 
-See: [Toolbar customisation](Toolbar-customisation)
+See: [Toolbar customisation](../Toolbar-customisation)
