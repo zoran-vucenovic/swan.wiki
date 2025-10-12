@@ -5,7 +5,7 @@
 Swan emulates ZX Spectrum 8-bit home computer. Emulated ZX Spectrum models are 16K, 48K, 128K and +2.
 Swan emulator is devoted to achieving accurate emulation, as well as friendly user interface.
 
-### Download
+## Download
 The latest released version can be downloaded here: https://github.com/zoran-vucenovic/swan/releases/latest
 
 **Note:** to have sound in Swan, you need **portaudio** library (http://www.portaudio.com/). Without portaudio Swan will work, but will not produce any sound.
