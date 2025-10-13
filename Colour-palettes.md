@@ -9,3 +9,5 @@ Swan comes with some predefined palettes but allows the user to change any colou
 <img width="319" height="517" alt="ColourPalletesEditor" src="https://github.com/user-attachments/assets/a18d4563-357e-426b-8b88-d4d3675e6284" />
 
 To make a change, click on the colour and choose the colour in the colour dialog provided by the os. Then click "add" to save the custom colour palette for later use.
+
+To emulate black and white tv, use "Convert to black and white" button, which creates the black and white scheme from currently selected colours.
