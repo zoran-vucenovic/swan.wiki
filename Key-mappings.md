@@ -1,4 +1,4 @@
-# Key mapping schemes
+## The Key mapping editor
 
 The Key mappings editor allows mapping of any key on your keyboard to any ZX Spectrum key or group of keys.
 
@@ -7,8 +7,6 @@ Each PC key can be mapped to more than one Spectrum key. In the default key mapp
 Then, the created key mapping can be given name and saved for later use.
 
 Many Spectrum games have unusual key controls and do not provide the option to redefine keys. Then, you can create a key mapping scheme for the game, give it the name of the particular game and use it whenever you play that game again.
-
-## The Key mapping editor
 
 <img width="450" height="763" alt="slika" src="https://github.com/user-attachments/assets/b9590022-1d99-4688-a334-e7e13c0d049a" />
 
