@@ -1,10 +1,10 @@
-# Toolbar customisation
+# The toolbar
 
 On top of the emulator, an array of buttons, called _toolbar_, can be shown (and it is shown by default).
 
 <img width="415" height="82" alt="Toolbar" src="https://github.com/user-attachments/assets/cf528635-167e-4e74-a5c6-4074a740c3a8" />
 
-## Editing the toolbar
+# Editing the toolbar
 The toolbar is fully customisable. Each button on the toolbar represent an entry from the main menu.
 To choose and arrange the set of buttons shown, use the _toolbar editor_.
 
