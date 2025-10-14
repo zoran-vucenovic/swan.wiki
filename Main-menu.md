@@ -68,11 +68,11 @@ If you don't remember where the commands on Spectrum keyboard are located, or if
 
 ### Key mappings
 
-See [Key mappings](Key-mappings)
+Opens the [Key mappings editor](Key-mappings).
 
 ### Colour palette
 
-See [Colour palettes](Colour-palettes)
+Opens the [Colour palette editor](Colour-palettes).
 
 ### Mute sound
 
@@ -81,6 +81,9 @@ See [Colour palettes](Colour-palettes)
 The user is offered the dialog to enter the path to portaudio library file.\
 The emulator uses the portaudio library to play sound. To be able to play sound, Swan needs to know where to locate the library file (.dll on Windows, or .so on Linux).\
 If the library file is located in the system path (or, on Windows, in the application directory), Swan should be able to locate it automatically and **this path should be left empty**.
+
+* On Windows, the portaudio dll can be [downloaded from here](https://github.com/spatialaudio/portaudio-binaries) -- you need the dll of the same bitness as the Swan executable.
+* On Linux, you can install portaudio from your distro's repository.
 
 ### Model
 
