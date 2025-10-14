@@ -45,7 +45,7 @@ Reset the computer -- the "hard" reset, as if the Spectrum is turned off and on.
 <img width="433" height="261" alt="slika" src="https://github.com/user-attachments/assets/541a3b58-9398-4455-8e55-cfcf494dc866" />
 
 * NMI -- the processor "non-maskable interrupt" pin. Most of the times it is like resetting the computer.
-* Reset CPU -- the processor "reset" pin -- the difference from [#Reset Spectrum](Reset-Spectrum) menu entry is that here only the processor is reset. You could hardly experience the difference, though.
+* Reset CPU -- the processor "reset" pin -- the difference from [Reset Spectrum](#Reset-Spectrum) menu entry is that here only the processor is reset. You could hardly experience the difference, though.
 
 ### Decrease speed, Increase speed, Normal speed, Full speed
 
