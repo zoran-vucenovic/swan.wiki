@@ -10,7 +10,7 @@ To choose and arrange the set of buttons shown, use the _toolbar editor_.
 
 There are three ways to open the toolbar editor:
 * choose Main menu -> Options -> Toolbar
-* open the [Options dialog](https://github.com/zoran-vucenovic/swan/wiki/Options-dialog) and on the left hand side choose Toolbar
+* open the [Options dialog](/wiki/Options-dialog) and on the left hand side choose Toolbar
 * right click on the toolbar and choose Toolbar options (you have this option if the toolbar is shown)
 
 ### The toolbar editor
