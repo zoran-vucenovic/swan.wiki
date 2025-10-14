@@ -24,7 +24,7 @@ Many of the settings found on the Options dialog can be found in the other place
     * Cassete info -- if a tape file is currently open in Swan, it can be saved in szx snapshot - it can be embedded in the snapshot (then it can be compressed with zlip algorithm or not) or just the path on current filesystem can be stored.
     * Do not compress ram and rom blocks -- the szx specification allows these to be compressed or not, check to skip compression
 
-### Auto saving in-memory snapshots
+## Auto saving in-memory snapshots
 
 <img width="564" height="547" alt="slika" src="https://github.com/user-attachments/assets/c94a656a-da6a-4aef-a068-463721997373" />
 
