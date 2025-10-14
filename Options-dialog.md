@@ -5,24 +5,24 @@ Many of the settings found on the Options dialog can be found in the other place
 
 <img width="578" height="438" alt="slika" src="https://github.com/user-attachments/assets/4ac0ca51-c9b8-480e-a798-6c39a3ded09e" />
 
-### Loading
-* On insert tape, auto show tape player
-* Fast Load
+* Loading
+    * On insert tape, auto show tape player
+    * Fast Load
 
-### Saving
-* CSW compression method (The CSW specification defines two compression possibilities: The simple RLE compression and Z-RLE -- RLE compression, further compressed using zlib algorithm)
+* Saving
+    * CSW compression method (The CSW specification defines two compression possibilities: The simple RLE compression and Z-RLE -- RLE compression, further compressed using zlib algorithm)
 
 ## Snapshot options
 
 <img width="502" height="407" alt="slika" src="https://github.com/user-attachments/assets/ebe358b6-6d87-443e-9e16-c9a7f93aeaac" />
 
-### Loading szx snapshots
-* Skip joystick information (ignore the joystick saved in the szx snapshot files)
-* Skip cassette information (do not try to load tape files saved in the szx snapshot files)
+* Loading szx snapshots
+    * Skip joystick information (ignore the joystick saved in the szx snapshot files)
+    * Skip cassette information (do not try to load tape files saved in the szx snapshot files)
 
-### Saving szx snapshots
-* Cassete info -- if a tape file is currently open in Swan, it can be saved in szx snapshot - it can be embedded in the snapshot (then it can be compressed with zlip algorithm or not) or just the path on current filesystem can be stored.
-* Do not compress ram and rom blocks -- the szx specification allows these to be compressed or not, check to skip compression
+* Saving szx snapshots
+    * Cassete info -- if a tape file is currently open in Swan, it can be saved in szx snapshot - it can be embedded in the snapshot (then it can be compressed with zlip algorithm or not) or just the path on current filesystem can be stored.
+    * Do not compress ram and rom blocks -- the szx specification allows these to be compressed or not, check to skip compression
 
 ### Auto saving in-memory snapshots
 
