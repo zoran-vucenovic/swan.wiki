@@ -1,5 +1,5 @@
-
-Many of the settings found on the Options dialog can be found in the other places in menu and shown as a separate window.
+> [!NOTE]
+> Some settings found on the Options dialog can be found in the other places in menu and shown as a separate window.
 
 ## Tape options
 
