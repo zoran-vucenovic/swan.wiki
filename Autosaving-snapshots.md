@@ -4,7 +4,7 @@ When playing games it is convenient to be able to go back to some point in histo
 Swan has the feature of autosaving history snapshots:
 
 In main menu, choose Options->Autosaving snapshots...
-On the top of window check "Auto create in-memory snapshots", adjust other options there if you want, click OK and continue with playing the game.
+On the top of the window check "Auto create in-memory snapshots", adjust other options there if you want, click `OK` and continue with playing the game.
 
 Whenever you want you can open the same dialog again and browse through saved history:
 ![AutosavingSnapshots](https://user-images.githubusercontent.com/7780451/209726505-31f491ca-4105-4dd5-ac79-058588b151b2.png)
