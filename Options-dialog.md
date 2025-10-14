@@ -10,7 +10,9 @@ Many of the settings found on the Options dialog can be found in the other place
     * Fast Load
 
 * Saving
-    * CSW compression method (The CSW specification defines two compression possibilities: The simple RLE compression and Z-RLE -- RLE compression, further compressed using zlib algorithm)
+    * CSW compression method -- The CSW specification defines two compression possibilities:
+        * The simple RLE compression
+        * Z-RLE (RLE compression, further compressed using zlib algorithm)
 
 ## Snapshot options
 
