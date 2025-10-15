@@ -6,27 +6,26 @@ The main menu, shown on the top of the Swan main window, contains all actions an
 
 ### Open
 
-The `Open` menu entry opens a tape or snapshot file.\
+This menu entry opens a tape or snapshot file.\
 The supported tape formats are: [tzx](https://worldofspectrum.net/TZXformat.html), [tap](https://sinclair.wiki.zxnet.co.uk/wiki/TAP_format), [pzx](http://zxds.raxoft.cz/pzx.html), [csw](https://web.archive.org/web/20220220082010/http://ramsoft.bbk.org.omegahg.com/csw.html)
 
 The supported snapshot formats: [szx](https://www.spectaculator.com/docs/svn/zx-state/intro.shtml), [sna](https://worldofspectrum.org/faq/reference/formats.htm#SNA), [z80](https://worldofspectrum.org/faq/reference/z80format.htm)
 
-Files (tapes and snapshots) can be packed in zip files; Swan will unpack in memory and load it. If a zip file contains more than one file with recognised extensions (tape of snapshot), the user will be offered a dialog to choose a file entry from the zip archive.
+Files (tapes and snapshots) can be packed in zip files; Swan will unpack the file from zip into memory and load it. If a zip file contains more than one file with recognised extensions (tape or snapshot), the list of these files will be offered to user, to choose a file entry from the zip archive.
 
 ### Save
 
-Saving snapshot - there are three Menu items for saving snapshot in the three supported formats
+Saving snapshot -- there are three Menu items for saving snapshot in the three supported snapshot file formats.
 
 ### Load binary file
 
-The binary file is directly loaded into the RAM memory (in the currently mapped RAM bank). The user is asked for the RAM start address where the binary is placed.
+The binary file is directly loaded into the RAM memory (inside the mounted RAM area). The user is asked for the RAM start address where the binary is placed.
 
 ### Recent files
 
 Choose from the list to quickly open a recent file:
 
 <img width="706" height="623" alt="slika" src="https://github.com/user-attachments/assets/117c833f-8b58-431b-9334-e82f4c9e4aab" />
-
 
 # Emulation
 
@@ -44,7 +43,7 @@ Reset the computer -- the "hard" reset, as if the Spectrum is turned off and on.
 
 <img width="433" height="261" alt="slika" src="https://github.com/user-attachments/assets/541a3b58-9398-4455-8e55-cfcf494dc866" />
 
-* NMI -- the processor "non-maskable interrupt" pin. Most of the times it is like resetting the computer.
+* NMI -- the processor non-maskable interrupt pin. Most of the times it is like resetting the computer.
 * Reset CPU -- the processor "reset" pin -- the difference from [Reset Spectrum](#Reset-Spectrum) menu entry is that here only the processor is reset. You could hardly experience the difference, though.
 
 ### Decrease speed, Increase speed, Normal speed, Full speed
@@ -58,13 +57,13 @@ Control the emulation speed
 ### Increase size, Decrease size
 
 The original size of Spectrum display looks small on modern computer resolutions. So, you would probably want to increase the size.\
-Use Page Up and Page Down keys to increase or decrease the screen size.
+Use `Page Up` and `Page Down` keys to increase or decrease the screen size.
 
 ### On-screen keyboard
 
 If you don't remember where the commands on Spectrum keyboard are located, or if you simply prefer using mouse to keyboard, the on-screen keyboard will help. When shift keys are clicked they remain down until another key is clicked.
 
-<img width="841" height="354" alt="slika" src="https://github.com/user-attachments/assets/f2ad86db-5ef3-4bc9-a6ac-2772700360cb" />
+<img width="841" height="354" alt="slika" src="https://github.com/user-attachments/assets/e0673629-a8da-4589-bb21-12ef2d1be7bf" />
 
 ### Key mappings
 
