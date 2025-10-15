@@ -91,6 +91,7 @@ Choose a Spectrum (and keyboard) model. Currently supported models are:
 * Spectrum 48K
 * Spectrum 128K
 * Spectrum +2
+
 When 16K or 48K model is chosen, you can also choose the keyboard model (keyboard issue 2 or issue 3)
 See also: [Spectrum model in Options dialog](Options-dialog#spectrum-model)
 
