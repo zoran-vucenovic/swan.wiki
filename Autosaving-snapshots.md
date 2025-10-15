@@ -1,4 +1,4 @@
-# Autosaving snapshots
+# Autosaving in-memory snapshots
 
 When playing games it is convenient to be able to go back to some point in history.
 Swan has the feature of autosaving history snapshots:
