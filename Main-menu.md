@@ -142,6 +142,28 @@ Opens the [All options dialog](Options-dialog).
 
 <img width="359" height="103" alt="Debug" src="https://github.com/user-attachments/assets/68ecc916-17e0-488e-ac0c-7a8413b78b79" />
 
+### Debugger
+
+Opens the Debugger window. _(To be written...)_
+
+### Pokes
+
+In many games you can cheat by "poking" the memory.\
+In [The Tipshop](https://www.the-tipshop.co.uk/cgi-bin/info.pl?name=Solomon%27s%20Key) website you can find the pokes for the game you need.\
+For example, in [the tipshop entry for Solomons Key](https://www.the-tipshop.co.uk/cgi-bin/info.pl?name=Solomon%27s%20Key) you can find:
+
+> Infinite Lives 49344,0  
+> Infinite Fireballs 50831,0  
+> Immunity 49334,201  
+> Infinite time 37995,0  
+
+Let's say that we want Immunity and Infinite time.  
+Then, after loading the game, we can enter these in the _Input pokes_ editor:
+
+<img width="361" height="409" alt="slika" src="https://github.com/user-attachments/assets/c2a35a04-a7e9-4334-90df-bfbb9aa71c6e" />
+
+
 # Help
 
-<img width="434" height="110" alt="Help" src="https://github.com/user-attachments/assets/38bd5ecf-3277-4393-be14-b3273738b847" />
+<img width="424" height="112" alt="slika" src="https://github.com/user-attachments/assets/53832436-2fd1-43af-90b9-94b1598a55ee" />
+
