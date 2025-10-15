@@ -6,7 +6,8 @@ The main menu, shown on the top of the Swan main window, contains all actions an
 
 ### Open
 
-This menu entry opens a tape or snapshot file.\
+This menu entry opens a tape or snapshot file.
+
 The supported tape formats are: [tzx](https://worldofspectrum.net/TZXformat.html), [tap](https://sinclair.wiki.zxnet.co.uk/wiki/TAP_format), [pzx](http://zxds.raxoft.cz/pzx.html), [csw](https://web.archive.org/web/20220220082010/http://ramsoft.bbk.org.omegahg.com/csw.html)
 
 The supported snapshot formats: [szx](https://www.spectaculator.com/docs/svn/zx-state/intro.shtml), [sna](https://worldofspectrum.org/faq/reference/formats.htm#SNA), [z80](https://worldofspectrum.org/faq/reference/z80format.htm)
@@ -138,6 +139,37 @@ Opens the [All options dialog](Options-dialog).
 
 <img width="404" height="301" alt="Tape" src="https://github.com/user-attachments/assets/7ea92696-9a52-4a73-9dcb-1ac10d5835b6" />
 
+### Show Tape player
+
+Shows [the tape player](Tape-player)
+
+### Insert tape
+
+Load a tape file (the supported tape formats are [tzx](https://worldofspectrum.net/TZXformat.html), [tap](https://sinclair.wiki.zxnet.co.uk/wiki/TAP_format), [pzx](http://zxds.raxoft.cz/pzx.html), [csw](https://web.archive.org/web/20220220082010/http://ramsoft.bbk.org.omegahg.com/csw.html)).
+
+Unlike [File->Open](#open) menu entry, here the snapshot files are ignored, only tape file formats are loaded. Also, if you choose a zip file, Swan will search for tape files only inside the zip.
+
+### Eject
+
+The tape is removed from the player (if it was loaded).
+
+### Play
+
+Start the tape (if a tape is loaded and not playing).
+
+### Stop
+
+Stop the tape (if playing).
+
+### Rewind, Previous block, Next block
+
+Move through the tape blocks.
+
+### Start tape recording (csw), Stop tape recording
+
+You can save Spectrum output to a csw file.\
+For example, if you have a programme typed in the emulated Spectrum, and type `SAVE "Something"`, choose "Start tape recording" in the menu and press enter inside Spectrum to start the output. After the Spectrum finishes the saving routine, choose "Stop tape recording". Then the Save dialog will pop up, asking you for a file path and name, and the csw file will be saved. This csw file can be then loaded in the Tape player.
+
 # Debug
 
 <img width="359" height="103" alt="Debug" src="https://github.com/user-attachments/assets/68ecc916-17e0-488e-ac0c-7a8413b78b79" />
@@ -161,7 +193,6 @@ Let's say that we want Immunity and Infinite time.
 Then, after loading the game, we can enter these in the _Input pokes_ editor:
 
 <img width="361" height="409" alt="slika" src="https://github.com/user-attachments/assets/c2a35a04-a7e9-4334-90df-bfbb9aa71c6e" />
-
 
 # Help
 
