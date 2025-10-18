@@ -62,7 +62,7 @@ Use `Page Up` and `Page Down` keys to increase or decrease the screen size.
 
 ### On-screen keyboard
 
-If you don't remember where the commands on Spectrum keyboard are located, or if you simply prefer using mouse to keyboard, the on-screen keyboard will help. When shift keys are clicked they remain down until another key is clicked.
+If you don't remember where the commands on Spectrum keyboard are located, or if you simply prefer using mouse to keyboard, the on-screen keyboard will help. When a shift key (Caps or Symbol shift) is clicked, it remains down until another key is clicked.
 
 <img width="841" height="354" alt="slika" src="https://github.com/user-attachments/assets/e0673629-a8da-4589-bb21-12ef2d1be7bf" />
 
