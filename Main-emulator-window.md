@@ -8,7 +8,7 @@ At the top of the window, **the main menu** is shown. All settings and actions c
 
 At the bottom of the main emulator window, the information bar is shown.
 
-In the bottom-right corner, there is a button which mutes/unmutes the sound. By clicking on the arrow next to it, the volume bar is shown, where the sound volume can be adjusted.
+At the bottom-right corner, there is a button which mutes/unmutes the sound. By clicking on the arrow next to it, the volume bar is shown, where the sound volume can be adjusted.
 
 <img width="84" height="207" alt="slika" src="https://github.com/user-attachments/assets/b2ff80da-bd36-4561-9af6-0edc8a7f8fb3" />
 
