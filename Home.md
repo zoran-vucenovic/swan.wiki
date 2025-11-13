@@ -9,7 +9,7 @@ Swan emulator is devoted to achieving accurate emulation, as well as friendly us
 The latest released version can be downloaded here: https://github.com/zoran-vucenovic/swan/releases/latest
 
 **Note:** to have sound in Swan, you need **portaudio** library (http://www.portaudio.com/). Without portaudio Swan will work, but will not produce any sound.
-* In Windows, you can put the portaudio dll in the same folder with swan.exe. You can find prebuild dll for example here: https://github.com/spatialaudio/portaudio-binaries **Important:** You have to choose the correct bitness (32-bit or 64-bit -- must be the same bitness as swan.exe)!
+* In Windows, you can put the portaudio dll in the same folder with swan.exe. You can find prebuilt dll for example here: https://github.com/spatialaudio/portaudio-binaries **Important:** You have to choose the correct bitness (32-bit or 64-bit -- must be the same bitness as swan.exe)!
 * In Linux, install libportaudio from your Linux distro's repository.
 
 Swan can open tape files (tzx, pzx, tap and csw), as well as snapshot files (szx, z80 and sna). To load tape, in main menu choose `Tape->Open tape file`, then in the emulator type `LOAD ""` and start the tape (`Tape->Play`). To speed up loading, choose `Options->Fast tape loading`.
