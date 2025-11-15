@@ -27,6 +27,6 @@ When you finish editing a scheme, click "Save as..." and give the scheme a name.
 ## Tips and notes
 
 - When key-to-joystick emulation is enabled, keys mapped to joystick controls take precedence over Spectrum-key mappings — a PC key assigned as a joystick control will act as joystick input rather than sending its Spectrum-key mapping.
-- Mapping function keys (F1–F12) will be captured by the editor and will prevent those keys' menu shortcuts from working; the menu actions remain accessible with the mouse.
+- Mapping function keys (F1–F12) will be captured by the emulated machine and will prevent those keys' menu shortcuts from working; the menu actions remain accessible with the mouse.
 - Some PC keys are mapped to Spectrum key combinations by default; you can override them or create additional mappings.
 - Use descriptive scheme names (for example the game title) if you plan to reuse a mapping for a particular game.
