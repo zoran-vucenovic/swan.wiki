@@ -10,6 +10,7 @@ Many Spectrum games have unusual key controls and do not provide the option to r
 
 <img width="450" height="763" alt="slika" src="https://github.com/user-attachments/assets/b9590022-1d99-4688-a334-e7e13c0d049a" />
 
+<a id="customanchor-spectrum-keys-dialog"></a>
 To map a key, click on "Add key mapping...", then you are asked to press a key on your keyboard. And then a new entry in the key list will appear and selected inside the editor. If the pressed key had had assigned a mapping already, it is found and selected. Then press "Edit..." to assign the Spectrum keys you want to this PC key. The dialog with Spectrum keys is shown:
 
 <img width="841" height="426" alt="slika" src="https://github.com/user-attachments/assets/174433ad-672d-4788-8717-b174e64cdc0f" />
