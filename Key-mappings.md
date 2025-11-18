@@ -4,7 +4,7 @@ The Key mappings editor lets you map any PC keyboard key to any ZX Spectrum key 
 
 In the default key mapping scheme some PC keys map to combinations of two Spectrum keys — for example, the PC key "+" is mapped to the Spectrum combination Symbol Shift + K (the Spectrum way to type "+"). You can name and save mapping schemes for later use, which is useful for games that do not allow in-game remapping.
 
-![Key mappings example](https://github.com/user-attachments/assets/b9590022-1d99-4688-a334-e7e13c0d049a)  
+![Key mappings example](images/key-mappings-editor.png)  
 *Example: the Key mappings editor window.*
 
 ## Mapping a key (step by step)
@@ -17,7 +17,7 @@ In the default key mapping scheme some PC keys map to combinations of two Spectr
    - Choose which Spectrum key or combination should be emulated by the selected PC key.
    - The dialog shows the Spectrum keys and allows selecting single keys or key combinations.
 
-![Spectrum keys dialog](https://github.com/user-attachments/assets/174433ad-672d-4788-8717-b174e64cdc0f)  
+![Spectrum keys dialog](images/spectrum-keys-dialog.png)  
 *Choose Spectrum key(s) to map to the selected PC key.*
 
 ## Saving and using mapping schemes

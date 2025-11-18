@@ -2,7 +2,7 @@ The main menu, shown on the top of the Swan main window, contains all actions an
 
 # File
 
-<img width="428" height="231" alt="File" src="https://github.com/user-attachments/assets/7bc06eeb-081e-4d8f-b310-7b8c796ead32" />
+![The File menu](images/menu-file.png)
 
 ### Open
 
@@ -24,13 +24,13 @@ The binary file is directly loaded into the RAM memory (inside the mounted RAM a
 
 ### Recent files
 
-Choose from the list to quickly open a recent file:
+Choose from the list to quickly open a recent file:  
 
-<img width="706" height="623" alt="slika" src="https://github.com/user-attachments/assets/117c833f-8b58-431b-9334-e82f4c9e4aab" />
+![The Recent files menu](images/menu-file-recent-files.png)
 
 # Emulation
 
-<img width="423" height="215" alt="Emulation" src="https://github.com/user-attachments/assets/6306e29c-5fdb-417c-95d4-2ccc018f31c4" />
+![The Emulation menu](images/menu-emulation.png)
 
 ### Pause
 
@@ -42,10 +42,12 @@ Reset the computer -- the "hard" reset, as if the Spectrum is turned off and on.
 
 ### Signal processor
 
-<img width="433" height="261" alt="slika" src="https://github.com/user-attachments/assets/541a3b58-9398-4455-8e55-cfcf494dc866" />
+Set the processor pins  
 
-* NMI -- the processor non-maskable interrupt pin. Most of the times it is like resetting the computer.
-* Reset CPU -- the processor "reset" pin -- the difference from [Reset Spectrum](#Reset-Spectrum) menu entry is that here only the processor is reset. You could hardly experience the difference, though.
+![Signal processor](images/menu-emulation-signal-processor.png)  
+
+- **NMI** — the processor "non-maskable interrupt" pin. Most of the times it is like resetting the computer.
+- **Reset CPU** — the processor "reset" pin — the difference from [Reset Spectrum](#Reset-Spectrum) menu entry is that here only the processor is reset. You could hardly experience the difference, though.
 
 ### Decrease speed, Increase speed, Normal speed, Full speed
 
@@ -53,7 +55,7 @@ Control the emulation speed
 
 # Options
 
-<img width="375" height="450" alt="Options" src="https://github.com/user-attachments/assets/fa21a2ed-4d2f-40e5-bfeb-1eeb67799c0f" />
+![The Options menu](images/menu-options.png)
 
 ### Increase size, Decrease size
 
@@ -64,7 +66,7 @@ Use `Page Up` and `Page Down` keys to increase or decrease the screen size.
 
 If you don't remember where the commands on Spectrum keyboard are located, or if you simply prefer using mouse to keyboard, the on-screen keyboard will help. When a shift key (Caps or Symbol shift) is clicked, it remains down until another key is clicked.
 
-<img width="841" height="354" alt="slika" src="https://github.com/user-attachments/assets/e0673629-a8da-4589-bb21-12ef2d1be7bf" />
+![The on-screen keyboard window](images/on-screen-keyboard.png)
 
 ### Key mappings
 
@@ -82,16 +84,16 @@ The user is offered the dialog to enter the path to portaudio library file.\
 The emulator uses the portaudio library to play sound. To be able to play sound, Swan needs to know where to locate the library file (.dll on Windows, or .so on Linux).\
 If the library file is located in the system path (or, on Windows, in the application directory), Swan should be able to locate it automatically and **this path should be left empty**.
 
-* On Windows, the portaudio dll can be [downloaded from here](https://github.com/spatialaudio/portaudio-binaries) -- you need the dll of the same bitness as the Swan executable.
-* On Linux, you can install portaudio from your distro's repository.
+- On Windows, the portaudio dll can be [downloaded from here](https://github.com/spatialaudio/portaudio-binaries) -- you need the dll of the same bitness as the Swan executable.
+- On Linux, you can install portaudio from your distro's repository.
 
 ### Model
 
 Choose a Spectrum (and keyboard) model. Currently supported models are:
-* Spectrum 16K
-* Spectrum 48K
-* Spectrum 128K
-* Spectrum +2
+- Spectrum 16K
+- Spectrum 48K
+- Spectrum 128K
+- Spectrum +2
 
 When 16K or 48K model is chosen, you can also choose the keyboard model (keyboard issue 2 or issue 3)
 See also: [Spectrum model in Options dialog](Options-dialog#spectrum-model)
@@ -111,9 +113,9 @@ Enable or disable the chosen joystick. See also [Joystick editor](Joystick-edito
 ### Fast tape loading
 
 Swan speeds up tape loading. Currently this is what Swan does:
-* if the tape uses the standard ROM loading routine, Swan intercepts [LD_EDGE_1 routine](https://skoolkid.github.io/rom/asm/05E3.html#05E7)
-* not every frame is drawn on the screen (screen drawing takes a lot of time, so skipping frames helps achieving speed. This is the only situation in which Swan doesn't draw every frame).
-* Full possible speed is on (no waiting between frames).
+- if the tape uses the standard ROM loading routine, Swan intercepts [LD_EDGE_1 routine](https://skoolkid.github.io/rom/asm/05E3.html#05E7)
+- not every frame is drawn on the screen (screen drawing takes a lot of time, so skipping frames helps achieving speed. This is the only situation in which Swan doesn't draw every frame).
+- Full possible speed is on (no waiting between frames).
 
 ### Autosaving snapshots
 
@@ -137,7 +139,7 @@ Opens the [All options dialog](Options-dialog).
 
 # Tape
 
-<img width="404" height="301" alt="Tape" src="https://github.com/user-attachments/assets/7ea92696-9a52-4a73-9dcb-1ac10d5835b6" />
+![The Tape menu](images/menu-tape.png)
 
 ### Show Tape player
 
@@ -172,7 +174,7 @@ For example, if you have a programme typed in the emulated Spectrum, and type `S
 
 # Debug
 
-<img width="359" height="103" alt="Debug" src="https://github.com/user-attachments/assets/68ecc916-17e0-488e-ac0c-7a8413b78b79" />
+![The Debug menu](images/menu-debug.png)
 
 ### Debugger
 
@@ -192,9 +194,8 @@ For example, in [the tipshop entry for Solomons Key](https://www.the-tipshop.co.
 Let's say that we want Immunity and Infinite time.  
 Then, after loading the game, we can enter these in the _Input pokes_ editor:
 
-<img width="361" height="409" alt="slika" src="https://github.com/user-attachments/assets/c2a35a04-a7e9-4334-90df-bfbb9aa71c6e" />
+![The Input pokes dialog](images/poke-input-dialog.png)
 
 # Help
 
-<img width="424" height="112" alt="slika" src="https://github.com/user-attachments/assets/53832436-2fd1-43af-90b9-94b1598a55ee" />
-
+![The Help menu](images/menu-help.png)

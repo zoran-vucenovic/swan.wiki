@@ -3,7 +3,7 @@
 
 ## Tape options
 
-<img width="578" height="438" alt="slika" src="https://github.com/user-attachments/assets/4ac0ca51-c9b8-480e-a798-6c39a3ded09e" />
+![Tape options](images/options-tape.png)
 
 * Loading
     * On insert tape, auto show tape player
@@ -16,7 +16,7 @@
 
 ## Snapshot options
 
-<img width="502" height="407" alt="slika" src="https://github.com/user-attachments/assets/ebe358b6-6d87-443e-9e16-c9a7f93aeaac" />
+![The snapshot options](images/options-snapshot.png)
 
 * Loading szx snapshots
     * Skip joystick information (ignore the joystick saved in the szx snapshot files)
@@ -28,7 +28,7 @@
 
 ## Auto saving in-memory snapshots
 
-<img width="564" height="547" alt="slika" src="https://github.com/user-attachments/assets/c94a656a-da6a-4aef-a068-463721997373" />
+![The autosaving snapshots options](images/options-auto-saving-in-memory-snapshots.png)
 
 These options are explained in the [Autosaving snapshots](Autosaving-snapshots), where they can also be set.
 
@@ -46,8 +46,7 @@ See: [Key mappings](Key-mappings)
 
 ## Spectrum model
 
-<img width="564" height="547" alt="slika" src="https://github.com/user-attachments/assets/66df683e-6b96-4843-ac14-2a35ca4a8ac0" />
-
+![Spectum model options](images/options-spectrum-model.png)
 
 Swan currently supports
 - Spectrum 16K
@@ -65,7 +64,7 @@ Spectrum +3 is not yet supported
 
 ## Sound options
 
-<img width="545" height="513" alt="slika" src="https://github.com/user-attachments/assets/925b0069-738b-4ac3-9758-1633615cd51e" />
+![Sound options](images/options-sound.png)
 
 **Path to portaudio library** -- to play sound, the portaudio library is used. Swan has to be able to find it. If it is not in system path (or, in Windows, in same directory where Swan executable is), here you have to store the full path to portaudio library.
 - On Windows, the portaudio dll can be [downloaded from here](https://github.com/spatialaudio/portaudio-binaries) -- you need the dll of the same bitness as the Swan executable.
